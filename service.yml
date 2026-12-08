@@ -4,21 +4,25 @@ type: datastore
 title: Valkey
 guidance: GUIDANCE.md
 options:
+- version: '9.2'
+  tag: 9.2-r7
+  digest: sha256:67904dc542b093b6d3a3dc12de2940eb8882e00e9c21c7b7cb4bb7c5a0da573f
+  eol: '2031-11-19T00:00:00+00:00'
 - version: '9.1'
-  tag: 9.1-r5
-  digest: sha256:57592195ec5a0b98192d0d80ab6f2d8428e94a0316cc79e262b47ed807b72b43
+  tag: 9.1-r7
+  digest: sha256:f4aaffcb9500b23df6c9042a66df16f34c02a5b84ff739edfae8bb727805205e
   eol: '2031-05-19T00:00:00+00:00'
 - version: '9.0'
-  tag: 9.0-r5
-  digest: sha256:2e76c2da63636c3daf53cb8d4e05529c200630a3b55c82a881800fe1c7192808
+  tag: 9.0-r7
+  digest: sha256:d06fb20d07fd91775673794e5456d02d0df7c7a790a00c204e75bfba41ab3d72
   eol: '2028-10-21T00:00:00+00:00'
 - version: '8.1'
-  tag: 8.1-r5
-  digest: sha256:b88013d0b317c40320d3ddcb44a4a2fb6f96920476a769e624e2ba48cb32597e
+  tag: 8.1-r7
+  digest: sha256:60a408cc0ed2da6b2262edab8c9e94857170a94408a30d3757a1cfe6d2f7501e
   eol: '2030-03-31T00:00:00+00:00'
 - version: '7.2'
-  tag: 7.2-r5
-  digest: sha256:9744638684c170ce0a202833f6843e74c3e0d85f811917c4fce1c5f0428ccce7
+  tag: 7.2-r7
+  digest: sha256:1ed6067432275cb3f0a5191c995664656712f475b91e367e4491473b122a3313
   eol: '2029-04-16T00:00:00+00:00'
 endpoints:
 - name: valkey

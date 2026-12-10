@@ -5,24 +5,24 @@ title: Valkey
 guidance: GUIDANCE.md
 options:
 - version: '9.2'
-  tag: 9.2-r7
-  digest: sha256:67904dc542b093b6d3a3dc12de2940eb8882e00e9c21c7b7cb4bb7c5a0da573f
+  tag: 9.2-r8
+  digest: sha256:599e44dedd6a4358f50e382ba421950b8bfc818d89a1ce3d915b22c15a29c4a8
   eol: '2031-11-19T00:00:00+00:00'
 - version: '9.1'
-  tag: 9.1-r7
-  digest: sha256:f4aaffcb9500b23df6c9042a66df16f34c02a5b84ff739edfae8bb727805205e
+  tag: 9.1-r8
+  digest: sha256:0f2918d7bcc1c403e366814e55163ef7396eeaab4b0848e15536f6c46131833e
   eol: '2031-05-19T00:00:00+00:00'
 - version: '9.0'
-  tag: 9.0-r7
-  digest: sha256:d06fb20d07fd91775673794e5456d02d0df7c7a790a00c204e75bfba41ab3d72
+  tag: 9.0-r8
+  digest: sha256:6f6252a062a8ce6150b49e3f86a82a9edabcd0bbd8d59ada1ca5e0f617e57b36
   eol: '2028-10-21T00:00:00+00:00'
 - version: '8.1'
-  tag: 8.1-r7
-  digest: sha256:60a408cc0ed2da6b2262edab8c9e94857170a94408a30d3757a1cfe6d2f7501e
+  tag: 8.1-r8
+  digest: sha256:146a9d44f9c2be8841e27e9515328da7a3b05a8d555c9dcd0fba9855d1b80fe2
   eol: '2030-03-31T00:00:00+00:00'
 - version: '7.2'
-  tag: 7.2-r7
-  digest: sha256:1ed6067432275cb3f0a5191c995664656712f475b91e367e4491473b122a3313
+  tag: 7.2-r8
+  digest: sha256:19e701b89196c5a35133904524bbe99d03d6f62abe8d2e836e9f595d1e479c30
   eol: '2029-04-16T00:00:00+00:00'
 endpoints:
 - name: valkey
